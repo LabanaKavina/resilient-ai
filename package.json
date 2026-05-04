@@ -1,0 +1,23 @@
+{
+  "name": "resilient-agent",
+  "version": "1.0.0",
+  "description": "Resilient Automation Agent - Full-stack application with React frontend and Node.js backend",
+  "scripts": {
+    "install:client": "cd client && npm install",
+    "install:server": "cd server && npm install",
+    "install:all": "npm run install:client && npm run install:server",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "build:client": "cd client && npm run build",
+    "start:server": "cd server && npm start"
+  },
+  "keywords": [
+    "automation",
+    "agent",
+    "react",
+    "express",
+    "fullstack"
+  ],
+  "author": "",
+  "license": "ISC"
+}
